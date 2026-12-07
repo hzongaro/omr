@@ -265,7 +265,7 @@ void TR::S390ConstantDataSnippet::addMetaDataForCodeAddress(uint8_t *cursor)
         } break;
 
         default:
-            TR_ASSERT(0, "relocation type not handled yet");
+            TR_ASSERT_FATAL(0, "relocation type %d not handled yet in %s %d\n", reloType, __FILE__, __LINE__);
     }
 
     if (comp->getOption(TR_EnableHCR)) {
